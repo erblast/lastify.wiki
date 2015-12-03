@@ -2,6 +2,15 @@ Welcome to the lastify wiki!
 
 This is a brief documentation of the lastify programm.
 
+# Database design
+Empty database is created by using the createDB function from createDB.py
+
+For the design layout download test.db from the repository directory and open with 
+
+http://sqlitebrowser.org/
+
+Lastify follows the general design patterns of relational databases
+
 # Database generation lastify
 current file_name: lastivy_v6
 makes optimized API requests to three different API and stores data in sqlite3 database
@@ -45,8 +54,9 @@ There are several threads that control thread behavior and facilitate debugging
 * output_controler (singleton)
 A thread that collects output variables from each thread and generates output at a given period. Each thread can create its own instance of an output_variable which is registered to the output_controler. All output is saved in 'output_log.csv'
  
-See docstring documentation of output_controler.py 
-Run: output_controler.py for an exemplary demonstration of its function
+   See docstring documentation of output_controler.py 
+
+   Run: output_controler.py for an exemplary demonstration of its function
 
 * call_controler_v2
 A thread controls the number of call made in a given period of time to one API. Uses output_controler
