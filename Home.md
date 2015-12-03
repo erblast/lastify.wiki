@@ -59,7 +59,7 @@ A thread that collects output variables from each thread and generates output at
    Run: output_controler.py for an exemplary demonstration of its function
 
 * call_controler_v2
-A thread controls the number of call made in a given period of time to one API. Uses output_controler
+A thread controls the number of calls made in a given period of time to one API. Uses output_controler
 see docstring call_controler_v2
 Run: call_controler_v2 for an exemplary demonstration of its function
 
