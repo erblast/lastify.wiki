@@ -67,7 +67,7 @@ Run: call_controler_v2 for an exemplary demonstration of its function
 A thread that takes a list of threading.events and a function (usually a function that blocks restarting behavior of one or more threads). When all events are set, ==True, function is executed
 
 * LOCKOWNER
-A thread that creates an output variable regeistered to output_controler that displays ownership of a given threading.Rlock. (useful for finding threads blocking the database lock)
+A thread that creates an output variable registered to output_controler that displays ownership of a given threading.Rlock. (useful for finding threads blocking the database lock)
 
 
 # Database access lastify
@@ -75,7 +75,7 @@ A thread that creates an output variable regeistered to output_controler that di
 current file_name: Filter.py
 this module contains a FilterManager which organises a number of filters that select specific data from the database.
 
-All classes are using the database lock, theoretically filters can be applied and statistic calculated while database generation is still ongoing
+All classes are using the database lock, theoretically filters can be applied and statistics calculated while database generation is still ongoing
 
 ### FilterManager
 * A class that logs all existing filters, calculates a list of all common ID items of each filter, generates meaningful statistics on filtered and unfiltered data. 
@@ -102,8 +102,8 @@ FilterPlays : Return IDs of items with a minimum and maximum number of plays by 
 FilterDate: Return IDs of items with release dates that fall in a given date range. Optional items not associated with a release date can be included.
 
 ### aggr_date_data Function
-Date database SELECT requests require complicated joins and grouping, mainly because release dates are only connected to album IDs. To get release dates for tracks, tracks need to be connected to corresponding albumIDs. These connections are incomplete and many tracks can be found on multiple releases. 
+Date database SELECT requests require complicated joins and grouping, mainly because release dates are only connected to albumIDs. To get release dates for tracks, tracks need to be connected to corresponding albumIDs. These connections are incomplete and many tracks can be found on multiple releases. 
 
 The function creates a temporary TABLE where all necessary TABLE JOINS are already integrated and a corresponding index.
 
-These TEMP TABLES are used by Filter and FilterManager classes
+These TEMP TABLES are used by Filter and FilterManager classes.
