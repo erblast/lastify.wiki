@@ -120,8 +120,11 @@ The GUI has been designed using Qt designer 4.8, it can be found in gui.ui
 ## Controler
 controler.py
 The controler connects the GUI with the database generation and access elements
+
 It transcribes gui.ui into python readable format gui.py
-It combines the python threading used in lastify.py for database generation with QtThreads by putting database generation, filtermanager and writers into seperate working threads
+
+It combines the python threading used in lastify.py for database generation with QtThreads by putting database 
+generation, filtermanager and writers into seperate working threads
 
 for details see dosctrings
 
