@@ -2,6 +2,12 @@ Welcome to the lastify wiki!
 
 This is a brief documentation of the lastify programm.
 
+# Visualisation of Database
+
+![Class Model Database](https://picload.org/view/dgriopii/folie1.png.html)
+
+![Data Flow Model](https://picload.org/view/dgriopiw/folie2.png.html)
+
 # Database design
 Empty database is created by using the createDB function from createDB.py
 
