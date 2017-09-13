@@ -4,9 +4,9 @@ This is a brief documentation of the lastify programm.
 
 # Visualisation of Database
 
-![Class Model Database](https://picload.org/view/dgriopii/folie1.png.html)
+![Class Model Database](https://pictr.com/images/2017/09/14/4a49498e00451ab873a4cc36b03cab2e.png)
 
-![Data Flow Model](https://picload.org/view/dgriopiw/folie2.png.html)
+![Data Flow Model](https://pictr.com/images/2017/09/14/bf16a06d1403108fca6828c083186f54.png)
 
 # Database design
 Empty database is created by using the createDB function from createDB.py
