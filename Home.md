@@ -138,3 +138,6 @@ The controler connects the GUI with the database generation and access elements
 
 for details see dosctrings
 
+# TODO calculate recommendations
+
+![](https://pictr.com/images/2017/09/14/a7671598d0e6a29e74746aaea014e98e.png)
